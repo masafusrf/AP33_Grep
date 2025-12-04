@@ -1,0 +1,6 @@
+1. grep -i -B 1 -A 24 'SEMANAS' consumos.txt > file1.txt
+2. grep -A 6 "EDIFICIO A" file1.txt | grep -v '\*\|SEMANAS\|EDIFICIO' > a.txt
+    grep -A 11 "EDIFICIO D" file1.txt | grep -v '\*\|SEMANAS\|EDIFICIO' > d.txt
+3. grep "TOTAL" totales.txt >> file2.txt
+    grep -E "L\s+M\s+X\s+J\s+V" consumos.txt >> file2.txt
+    grep -E "^sem[0-9]" totales.txt >> file2.txt
